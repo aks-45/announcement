@@ -1,0 +1,15 @@
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+python-service/__pycache__/
+python-service/logs/
+python-service/audio-cache/
+python-service/*.mp3
+python-service/test_edge_tts.py
+python-service/app.py
+*.pyc
+.env
+**/.env
+.DS_Store
+dist/
+build/
